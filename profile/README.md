@@ -1,4 +1,4 @@
-# Click.ru Company Brain
+# ![Click.ru Company Brain](https://raw.githubusercontent.com/click-company-brain/.github/main/profile/click-company-brain.svg)
 
 Мы в [Click.ru](https://click.ru/) разрабатываем Company Brain, чтобы команды могли задавать вопросы о бизнесе на обычном языке, сопоставлять данные из разных источников и проверять выводы.
 
